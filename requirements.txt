@@ -1,0 +1,6 @@
+jax[cpu]>=0.4.30
+pennylane>=0.38
+scikit-learn>=1.4
+pandas>=2.0
+matplotlib>=3.8
+numpy>=1.26
